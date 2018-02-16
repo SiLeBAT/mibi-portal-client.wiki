@@ -26,7 +26,7 @@ Resolves: #0
 ````
 5. Checkout develop & make sure it's up-to-date
 ````
-$ git co develop
+$ git checkout develop
 $ git pull
 ````
 6. Merge the feature onto develop (with the no-ff flag set)
