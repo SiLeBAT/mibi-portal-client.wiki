@@ -41,7 +41,7 @@ $ git pull
 
 9. Delete your local branch
 
-`$ git branch -d feature/123 develop`
+`$ git branch -d feature/123`
 
 ### TODO
 1. External developer workflow
