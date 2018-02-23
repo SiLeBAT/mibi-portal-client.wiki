@@ -1,4 +1,4 @@
-# First View (MPV_A)
+## First View (MPV_A)
 
 This is what the user sees when the Mibi-Portal link is opened in a browser.
 
