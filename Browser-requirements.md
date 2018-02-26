@@ -1,16 +1,17 @@
-The browsers listed below are tested for working with the portal.
-
-Mozilla Firefox browsers: Mozilla Firefox ESR 52 and above
-
-Google Chrome browsers: Google Chrome 64 and above
-
-Microsoft Edge browsers: Microsoft Edge 41 and above
+The browsers listed below are tested for working with the portal:
 
 
+**Mozilla Firefox**: Mozilla Firefox ESR 52 and above
 
-Opera browsers: no
+**Google Chrome**: Google Chrome 64 and above
 
-Microsoft Internet Explorer browsers: no
+**Microsoft Edge**: Microsoft Edge 41 and above
 
-Apple Safari browsers: no
+
+
+**Opera**: no
+
+**Microsoft Internet Explorer**: no
+
+**Apple Safari**: no
 
