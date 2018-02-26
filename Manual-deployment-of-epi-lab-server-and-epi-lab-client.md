@@ -50,7 +50,7 @@ Running the app:
 
   `  $ npm start`
 
-- start frontend, in epi-lab-slient:
+- start frontend, in epi-lab-client:
 
   `  $ npm start`
 
