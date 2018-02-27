@@ -1,9 +1,21 @@
 state: 26th Feb 2018
 
+### create archives, local:
 
-* create archives, xx_xx_xxxx -> current date; exclude node_modules, other excluded files needs to be determined:
+* epi-lab-client (develop)
 
-  `$ tar --exclude='epi-lab-client/node_modules' -czvf epi-lab-client_xx_xx_xxxx.tar.gz epi-lab-client`
+  `$ yarn`
+
+  `$ npm run build:staging`
+
+  `tar -czvf public_xx_xx_xxxx.tar.gz public`
+
+
+* epi-lab-server (develop)
+
+  `$ yarn`
+
+  `$ npm run build:staging`
 
   `$ tar --exclude='epi-lab-server/node_modules' -czvf epi-lab-server_xx_xx_xxxx.tar.gz epi-lab-server`
 
@@ -16,45 +28,57 @@ state: 26th Feb 2018
 
 * from <intermediate server> copy both archives to the web server machine:
 
-  `$ scp epi-lab-* xxx@<web_server>:/...`
+  `$ scp epi-lab-server_xx_xx_xxxx.tar.gz public_xx_xx_xxxx.tar.gz xxx@<web_server>:/...`
 
 
 ### on the web server machine
 
 
-Currently the app is running under a user accountr. We need to get nodejs and mongodb installed globally
+Currently the app is running under a user account. We need to get nodejs and mongodb installed globally
 in order to run the app systemwide.
 
 Installation dir:
 
-- unpack archives:
 
-  `  $ tar -xzvf epi-lab-client_xx_xx_xxxx.tar.gz`
+* If not yet done:
 
-  `  $ tar -xzvf epi-lab-server_xx_xx_xxxx.tar.gz`
+  `$ sudo npm install -g forever`
 
-- in epi-lab-server
 
-  `  $ yarn`
+* backup old epi-lab-server to save conf.json:
 
-- in epi-lab-client
+  `$ mv epi-lab-server epi-lab-server.bck`
 
-  `  $ yarn`
 
-Running the app:
-- start mongo
+* unpack archives:
 
-- start backend, in epi-lab-server:
+  `$ tar -xzvf epi-lab-server_xx_xx_xxxx.tar.gz`
 
-  `  $ export NODE_ENV=production`
+  `$ yarn`
 
-  `  $ npm start`
+  `$ npm run build:staging`
 
-- start frontend, in epi-lab-client:
 
-  `  $ npm start`
+* in epi-lab-server copy public archive to lib/
 
-  `  $ ng build`
+
+* in epi-lab-server/lib
+
+  `tar -xzvf public_xx_xx_xxxx.tar.gz`
+
+
+* in epi-lab-server
+
+  `$ forever start lib/server.js`
+
+
+* follow log file
+
+  `$ forever list`
+
+  `$ tail -f <path_to_logfile>`
+
+
 
 
 
