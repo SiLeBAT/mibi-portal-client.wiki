@@ -14,10 +14,26 @@ The user only sees a login button and a huge central button.<br>
 
 
 ![MPV_C](https://github.com/SiLeBAT/epi-lab-client/blob/master/Mibi-Portal_C.png)<br>
-* MPV_C_01: <br>
-* MPV_C_01: <br>
-* MPV_C_01: <br>
-* MPV_C_01: <br>
-* MPV_C_01: <br>
-* MPV_C_01: <br>
-* MPV_C_01: <br>
+* MPV_C_01: Mibi-Portal; no function, just to know what this Website is called;<br>
+* MPV_C_02: The last button that has been aktivated is shown with a fat white border (in contrast to all the other buttons with a slim white border).<br>
+* MPV_C_03: <br>
+* MPV_C_04: <br>
+* MPV_C_05: <br>
+* MPV_C_06: <br>
+* MPV_C_07: <br>
+* MPV_C_08: <br>
+* MPV_C_09: <br>
+* MPV_C_10: <br>
+* MPV_C_11: <br>
+* MPV_C_12: <br>
+* MPV_C_13: <br>
+* MPV_C_14: <br>
+* MPV_C_15: <br>
+* MPV_C_16: <br>
+* MPV_C_17: <br>
+* MPV_C_18: <br>
+* MPV_C_19: <br>
+* MPV_C_20: <br>
+* MPV_C_21: <br>
+* MPV_C_22: <br>
+* MPV_C_23: <br>
