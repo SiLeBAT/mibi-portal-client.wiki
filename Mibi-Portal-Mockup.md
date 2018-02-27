@@ -15,3 +15,9 @@ The user only sees a login button and a huge central button.<br>
 
 ![MPV_C](https://github.com/SiLeBAT/epi-lab-client/blob/master/Mibi-Portal_C.png)<br>
 * MPV_C_01: <br>
+* MPV_C_01: <br>
+* MPV_C_01: <br>
+* MPV_C_01: <br>
+* MPV_C_01: <br>
+* MPV_C_01: <br>
+* MPV_C_01: <br>
