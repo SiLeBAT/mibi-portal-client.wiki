@@ -11,5 +11,7 @@ The user only sees a login button and a huge central button.<br>
 
 ![MPV_B](https://github.com/SiLeBAT/epi-lab-client/blob/master/Mibi-Portal_B.png)<br>
 * MPV_B_01: Small notice, highlighted; appears, if the user is NOT logged in and uploads a Probeneinsendebogen. If the user clicks the button 'Login', the portal should display the validation result again after the login procedure. The user must be able to save this validation result and to send data directly to BfR (without having to upload the same Probeneinsendebogen again).<br>
+
+
 ![MPV_C](https://github.com/SiLeBAT/epi-lab-client/blob/master/Mibi-Portal_C.png)<br>
 * MPV_C_01: <br>
