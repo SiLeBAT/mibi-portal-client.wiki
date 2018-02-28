@@ -21,19 +21,24 @@ Entries can be corrected online and the validation routine will start anew - eit
 * MPV_C_02: The last button that has been aktivated is shown with a fat white border (in contrast to all the other buttons with a slim white border).<br>
 * MPV_C_03: Upload a Probeneinsendebogen; click on button opens a file browser in which only XLS and XLSX can be selected; see 
 [#14](https://github.com/SiLeBAT/epi-lab-client/issues/14), 
-[#16](https://github.com/SiLeBAT/epi-lab-client/issues/16)<br>
+[#16](https://github.com/SiLeBAT/epi-lab-client/issues/16).<br>
 * MPV_C_04: Enter data by hand; click on button opens a new table with file headline (see MPV_C_21), the Probeneinsendebogen column headlines and one empty data row; ; see 
 [#17](https://github.com/SiLeBAT/epi-lab-client/issues/17), 
 [#18](https://github.com/SiLeBAT/epi-lab-client/issues/18),
 [#19](https://github.com/SiLeBAT/epi-lab-client/issues/19),
 [#25](https://github.com/SiLeBAT/epi-lab-client/issues/25),
 [#26](https://github.com/SiLeBAT/epi-lab-client/issues/26),
-[#27](https://github.com/SiLeBAT/epi-lab-client/issues/27)<br>
-* MPV_C_05: <br>
-* MPV_C_06: <br>
-* MPV_C_07: <br>
-* MPV_C_08: <br>
-* MPV_C_09: <br>
+[#27](https://github.com/SiLeBAT/epi-lab-client/issues/27).<br>
+* MPV_C_05: Validate data; in the user profile the user can choose whether data which were edited online will be validated after a cell was changed or only if this button is clicked.<br>
+* MPV_C_06: Edit data; if the user has uploaded and saved data sets which have not been sent to BfR, this button shows the number of rows (here: 12). If this button is clicked, these 12 rows will be shown and errors, warnings and autocorrections will be highlighted in red, yellow and blue.<br>
+* MPV_C_07: Send data; clicking the large button starts one of the options preselected by the user:<br>
+1. Send data to BfR by email<br>
+2. Send data to BfR by email and open file browser to save data as Probeneinsendebogen (for each NRL one file)<br>
+3. Send data to BfR by email and open print menu to print the Probeneinsendebogen (for each NRL one file)<br>
+3. Send data to BfR by email, open file browser to save data as Probeneinsendebogen and, finally, open print menu<br>
+The user can set the preferred option in the user profile or select the option directly by clicking the narrow button on the right of "Daten senden"<br>
+* MPV_C_08: Print Probeneinsendebogen; opens print menu to print the Probeneinsendebogen (for each NRL one file)<br>
+* MPV_C_09: Save data; if the user wants to keep uploaded data but not yet send them to BfR, data can be stored online. All data rows will be shown <br>
 * MPV_C_10: <br>
 * MPV_C_11: <br>
 * MPV_C_12: <br>
