@@ -6,7 +6,10 @@ This is what the user sees when the Mibi-Portal link is opened in a browser.
 
 The user only sees a login button and a huge central button.<br>
 * MPV_A_01: Login button<br>
-* MPV_A_02: Upload button. This button can be clicked, after which a file browser opens and only a Probeneinsendebogen can be selected (meaning XLS or XLSX with first sheet name "Einsendeformular"). Another option is to drag and drop a Probeneinsendebogen onto this button. Both options trigger the validation routine.
+* MPV_A_02: Upload button. This button can be clicked, after which a file browser opens and only a Probeneinsendebogen can be selected (meaning XLS or XLSX with first sheet name "Einsendeformular"). Another option is to drag and drop a Probeneinsendebogen onto this button. Both options trigger the validation routine; see 
+[#14](https://github.com/SiLeBAT/epi-lab-client/issues/14), 
+[#16](https://github.com/SiLeBAT/epi-lab-client/issues/16)<br>
+Entries can be corrected online and the validation routine will start anew - either 
 
 
 ![MPV_B](https://github.com/SiLeBAT/epi-lab-client/blob/master/Mibi-Portal_B.png)<br>
@@ -14,10 +17,18 @@ The user only sees a login button and a huge central button.<br>
 
 
 ![MPV_C](https://github.com/SiLeBAT/epi-lab-client/blob/master/Mibi-Portal_C.png)<br>
-* MPV_C_01: Mibi-Portal; no function, just to know what this Website is called;<br>
+* MPV_C_01: Mibi-Portal; no function, just for the user to know what this Website is called;<br>
 * MPV_C_02: The last button that has been aktivated is shown with a fat white border (in contrast to all the other buttons with a slim white border).<br>
-* MPV_C_03: <br>
-* MPV_C_04: <br>
+* MPV_C_03: Upload a Probeneinsendebogen; click on button opens a file browser in which only XLS and XLSX can be selected; see 
+[#14](https://github.com/SiLeBAT/epi-lab-client/issues/14), 
+[#16](https://github.com/SiLeBAT/epi-lab-client/issues/16)<br>
+* MPV_C_04: Enter data by hand; click on button opens a new table with file headline (see MPV_C_21), the Probeneinsendebogen column headlines and one empty data row; ; see 
+[#17](https://github.com/SiLeBAT/epi-lab-client/issues/17), 
+[#18](https://github.com/SiLeBAT/epi-lab-client/issues/18),
+[#19](https://github.com/SiLeBAT/epi-lab-client/issues/19),
+[#25](https://github.com/SiLeBAT/epi-lab-client/issues/25),
+[#26](https://github.com/SiLeBAT/epi-lab-client/issues/26),
+[#27](https://github.com/SiLeBAT/epi-lab-client/issues/27)<br>
 * MPV_C_05: <br>
 * MPV_C_06: <br>
 * MPV_C_07: <br>
