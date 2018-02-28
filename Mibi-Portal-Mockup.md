@@ -41,7 +41,7 @@ The user can set the preferred option in the user profile or select the option d
 * MPV_C_09: Save data; if the user wants to keep uploaded data but not yet send them to BfR, data can be stored online. Data rows which were not sent will be shown if button "Daten bearbeiten" is clicked (see MPV_C_06) and all data rows can be seen if button "Meine Daten" is clicked (see MPV_C_10).<br>
 * MPV_C_10: My data; shows all data rows the user has uploaded; in the user profile the user can set visualisation options:<br>
 1. Show all data<br>
-2. Show data from this year (this is relevant because every Zoonosen-Stichprobenplan is valid from 1.1. to 31.12.<br>
+2. Show data from this year (this is relevant because every Zoonosen-Stichprobenplan is valid from 1.1. to 31.12.)<br>
 3. Show data from last month<br>
 4. Show last [Number] uploads (e.g. last 10 uploads; if there were nine uploads with two data rows and one upload containing 30 data rows, then 48 data rows will be shown)<br>
 5. Sho last [Number] data rows (e.g. 20 rows)<br>
@@ -49,7 +49,7 @@ The user can set the preferred option in the user profile or select the option d
 1. Send email to BfR<br>
 2. Send email to BfR and attach screenshot from current view (similar to ALT+Print)<br>
 3. Send email to BfR and attach screenshot of highlighted data row; after clicking the button, the user is requested to click on a data row (e.g. click on row header)<br>
-* MPV_C_12: <br>
+* MPV_C_12: User profile; show user profile<br>
 * MPV_C_13: <br>
 * MPV_C_14: <br>
 * MPV_C_15: <br>
